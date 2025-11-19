@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+geopy
+pyproj
+folium
+streamlit-folium
+matplotlib
